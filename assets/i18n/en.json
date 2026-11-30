@@ -20,7 +20,8 @@
     "team": "Team",
     "contact": "Contact",
     "features": "Features",
-    "fieldTech": "Field Tech"
+    "fieldTech": "Field Tech",
+    "videos": "Videos"
   },
   "language": {
     "esShort": "ES",
@@ -343,6 +344,8 @@
     "endpointError": "The contact service didn't respond. Please try again or email us directly."
   },
   "footer": {
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy",
     "description": "Clearer fruit logistics, from the field to your customer.",
     "navLabel": "Footer navigation",
     "backToTop": "Back to top",
@@ -389,5 +392,22 @@
     "chip1": "Objective quality",
     "chip2": "Logged shipment",
     "producerPhotoAlt": "Hand-harvested fresh blueberry bucket in field"
+  },
+  "videos": {
+    "eyebrow": "Media & Presentation",
+    "title": "Watch FruitLogix in action",
+    "intro": "Discover the impact of our logistics solution and the development process of the team behind it.",
+    "product": {
+      "chip": "Product",
+      "title": "About The Product",
+      "desc": "Technical demonstration of FruitLogix: connecting growers, distributors, and commercial clients while streamlining orders, traceability, and quality control.",
+      "action": "Watch on YouTube"
+    },
+    "team": {
+      "chip": "Team",
+      "title": "About The Team",
+      "desc": "Walkthrough of our agile workflow with Lean UX, native and multiplatform app development, Firebase deployment, and individual testimonials from RebooTech.",
+      "action": "Watch on YouTube"
+    }
   }
 }
