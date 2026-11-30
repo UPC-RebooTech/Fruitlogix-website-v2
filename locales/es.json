@@ -20,7 +20,8 @@
     "team": "Equipo",
     "contact": "Contacto",
     "features": "Funciones",
-    "fieldTech": "Campo"
+    "fieldTech": "Campo",
+    "videos": "Videos"
   },
   "language": {
     "esShort": "ES",
@@ -391,5 +392,22 @@
     "chip1": "Calidad objetiva",
     "chip2": "Carga registrada",
     "producerPhotoAlt": "Balde con arándanos cosechados a mano en el campo"
+  }
+  "videos": {
+    "eyebrow": "Multimedia & Presentación",
+    "title": "Conoce FruitLogix en acción",
+    "intro": "Descubre el impacto de nuestra solución logística y el proceso de trabajo del equipo detrás de su desarrollo.",
+    "product": {
+      "chip": "Producto",
+      "title": "About The Product",
+      "desc": "Demostración técnica de FruitLogix: cómo conectamos productores, distribuidores y clientes comerciales optimizando pedidos, trazabilidad y control de calidad.",
+      "action": "Ver en YouTube"
+    },
+    "team": {
+      "chip": "Equipo",
+      "title": "About The Team",
+      "desc": "Recorrido por nuestro proceso ágil con Lean UX, desarrollo de apps nativas y multiplataforma, despliegue con Firebase y testimonios individuales de RebooTech.",
+      "action": "Ver en YouTube"
+    }
   }
 }
